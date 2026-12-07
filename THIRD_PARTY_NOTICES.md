@@ -5,9 +5,9 @@ This app bundles the third-party components listed below. Each license text is r
 
 | ส่วนประกอบ / Component | ใช้ทำอะไร | ใบอนุญาต |
 |---|---|---|
+| Kanit (Cadson Demak) | ฟอนต์เลขวันที่ ชื่อเดือน และชื่อวัน (ธีมใหม่) | SIL OFL 1.1 |
 | Sarabun (Cadson Demak) | ฟอนต์ข้อความไทย | SIL OFL 1.1 |
-| Noto Serif (Noto Project Authors) | ฟอนต์เลขวันที่/ชื่อเดือนอังกฤษ | SIL OFL 1.1 |
-| Noto Serif TC (Adobe / Google) | ตัวอักษรจีนในปฏิทิน | SIL OFL 1.1 |
+| Noto Sans TC (Adobe / Google) | ตัวอักษรจีนในปฏิทิน (ธีมใหม่) | SIL OFL 1.1 |
 | AndroidX (Compose, Activity, Core, Ink, Input) ของ The Android Open Source Project | ส่วนประกอบแอป / เส้นหมึก | Apache 2.0 |
 | Kotlin และ kotlinx (coroutines, serialization) ของ JetBrains s.r.o. และผู้ร่วมพัฒนา | ภาษาและไลบรารีรันไทม์ | Apache 2.0 |
 | Guava ListenableFuture, Gson, JSpecify, Error Prone annotations (Google และผู้ร่วมพัฒนา) | ไลบรารีที่ AndroidX ดึงมาใช้ | Apache 2.0 |
@@ -22,13 +22,13 @@ This app bundles the third-party components listed below. Each license text is r
 
 ---
 
-## SIL Open Font License 1.1 — Sarabun, Noto Serif, Noto Serif TC
+## SIL Open Font License 1.1 — Kanit, Sarabun, Noto Sans TC
+
+Kanit: Copyright 2015 The Kanit Project Authors (https://github.com/cadsondemak/Kanit)
 
 Sarabun: Copyright 2018 The Sarabun Project Authors (https://github.com/cadsondemak/Sarabun)
 
-Noto Serif: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
-
-Noto Serif TC: Copyright 2012 Google Inc. All Rights Reserved. · (c) 2017-2024 Adobe (http://www.adobe.com/).
+Noto Sans TC: Copyright 2012 Google Inc. All Rights Reserved. · (c) 2014-2024 Adobe (http://www.adobe.com/).
 
 ฟอนต์ที่ฝังในแอปเป็นไฟล์ตัดย่อ/ปรับน้ำหนัก (subset/instance) ตามที่ OFL อนุญาต และไม่ถูกขายแยกต่างหาก
 The embedded fonts are subsets/instances, distributed with the application and not sold by themselves.
