@@ -1,6 +1,6 @@
 # Third-Party Notices — ThaiCalendar APK
 
-แอป ThaiCalendar (ไฟล์ติดตั้งใน repo นี้) มีส่วนประกอบของผู้อื่นดังต่อไปนี้ ข้อความใบอนุญาตแนบครบด้านล่างตามเงื่อนไขของแต่ละใบอนุญาต
+แอป ThaiCalendar มีส่วนประกอบของผู้อื่นดังต่อไปนี้ ข้อความใบอนุญาตแนบครบด้านล่างตามเงื่อนไขของแต่ละใบอนุญาต
 This app bundles the third-party components listed below. Each license text is reproduced in full as its terms require.
 
 | ส่วนประกอบ / Component | ใช้ทำอะไร | ใบอนุญาต |
@@ -10,6 +10,10 @@ This app bundles the third-party components listed below. Each license text is r
 | Noto Serif TC (Adobe / Google) | ตัวอักษรจีนในปฏิทิน | SIL OFL 1.1 |
 | AndroidX (Compose, Activity, Core, Ink, Input) ของ The Android Open Source Project | ส่วนประกอบแอป / เส้นหมึก | Apache 2.0 |
 | Kotlin และ kotlinx (coroutines, serialization) ของ JetBrains s.r.o. และผู้ร่วมพัฒนา | ภาษาและไลบรารีรันไทม์ | Apache 2.0 |
+| Guava ListenableFuture, Gson, JSpecify, Error Prone annotations (Google และผู้ร่วมพัฒนา) | ไลบรารีที่ AndroidX ดึงมาใช้ | Apache 2.0 |
+| Abseil (Google) | ส่วนประกอบ native ใน libink.so (เส้นหมึก) | Apache 2.0 |
+| Protocol Buffers (Google) | ส่วนประกอบ native ใน libink.so (เส้นหมึก) | BSD-3-Clause |
+| SQLite (D. Richard Hipp และผู้ร่วมพัฒนา) | ฐานข้อมูลใน libsqliteJni.so | สาธารณสมบัติ (Public Domain) |
 | hyper-calendar (Kitsu Yui) | ตารางชนิดปีจันทรคติไทยอ้างอิง พ.ศ. 2535–2570 | BSD-3-Clause |
 | thailand-open-data (ppraserts) | ข้อมูลวันหยุดตั้งต้น พ.ศ. 2569 | MIT |
 
@@ -20,20 +24,18 @@ This app bundles the third-party components listed below. Each license text is r
 
 ## SIL Open Font License 1.1 — Sarabun, Noto Serif, Noto Serif TC
 
-Copyright 2018 The Sarabun Project Authors (https://github.com/cadsondemak/Sarabun)
+Sarabun: Copyright 2018 The Sarabun Project Authors (https://github.com/cadsondemak/Sarabun)
 
-Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+Noto Serif: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
 
-Copyright 2012 Google Inc. All Rights Reserved.
+Noto Serif TC: Copyright 2012 Google Inc. All Rights Reserved. · (c) 2017-2024 Adobe (http://www.adobe.com/).
 
 ฟอนต์ที่ฝังในแอปเป็นไฟล์ตัดย่อ/ปรับน้ำหนัก (subset/instance) ตามที่ OFL อนุญาต และไม่ถูกขายแยกต่างหาก
 The embedded fonts are subsets/instances, distributed with the application and not sold by themselves.
 
------------------------------------------------------------
-SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
------------------------------------------------------------
+### SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 
-PREAMBLE
+### PREAMBLE
 The goals of the Open Font License (OFL) are to stimulate worldwide
 development of collaborative font projects, to support the font creation
 efforts of academic and linguistic communities, and to provide a free and
@@ -49,7 +51,7 @@ however, cannot be released under any other type of license. The
 requirement for fonts to remain under this license does not apply
 to any document created using the fonts or their derivatives.
 
-DEFINITIONS
+### DEFINITIONS
 "Font Software" refers to the set of files released by the Copyright
 Holder(s) under this license and clearly marked as such. This may
 include source files, build scripts and documentation.
@@ -68,7 +70,7 @@ new environment.
 "Author" refers to any designer, engineer, programmer, technical
 writer or other person who contributed to the Font Software.
 
-PERMISSION & CONDITIONS
+### PERMISSION & CONDITIONS
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of the Font Software, to use, study, copy, merge, embed, modify,
 redistribute, and sell modified and unmodified copies of the Font
@@ -101,11 +103,11 @@ distributed under any other license. The requirement for fonts to
 remain under this license does not apply to any document created
 using the Font Software.
 
-TERMINATION
+### TERMINATION
 This license becomes null and void if any of the above conditions are
 not met.
 
-DISCLAIMER
+### DISCLAIMER
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
@@ -118,7 +120,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ---
 
-## Apache License 2.0 — AndroidX, Kotlin, kotlinx
+## Apache License 2.0 — AndroidX, Kotlin, kotlinx, Abseil, Guava, Gson, JSpecify, Error Prone
+
+Copyright The Android Open Source Project · Copyright JetBrains s.r.o. and Kotlin Programming Language contributors · Copyright The Abseil Authors · Copyright The Guava Authors · Copyright Google Inc. (Gson) · Copyright The JSpecify Authors · Copyright The Error Prone Authors
 
 Apache License
                            Version 2.0, January 2004
@@ -337,6 +341,50 @@ Redistribution and use in source and binary forms, with or without modification,
 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+## BSD 3-Clause — Protocol Buffers (ใน libink.so)
+
+Copyright 2008 Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Code generated by the Protocol Buffer compiler is owned by the owner
+of the input file used when generating it.  This code is not
+standalone and requires a support library to be linked with it.  This
+support library is itself covered by the above license.
+
+---
+
+## สาธารณสมบัติ (Public Domain) — SQLite
+
+SQLite (https://sqlite.org/copyright.html) อยู่ในสาธารณสมบัติ ผู้เขียนสละลิขสิทธิ์ทั้งหมด ไม่ต้องมีใบอนุญาต
+SQLite is in the Public Domain. The author disclaims copyright to this source code. In place of a legal notice, here is a blessing: May you do good and not evil. May you find forgiveness for yourself and forgive others. May you share freely, never taking more than you give.
 
 ---
 
