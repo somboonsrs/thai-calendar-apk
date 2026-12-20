@@ -16,6 +16,7 @@ This app bundles the third-party components listed below. Each license text is r
 | SQLite (D. Richard Hipp และผู้ร่วมพัฒนา) | ฐานข้อมูลใน libsqliteJni.so | สาธารณสมบัติ (Public Domain) |
 | hyper-calendar (Kitsu Yui) | ตารางชนิดปีจันทรคติไทยอ้างอิง พ.ศ. 2535–2570 | BSD-3-Clause |
 | thailand-open-data (ppraserts) | ข้อมูลวันหยุดตั้งต้น พ.ศ. 2569 | MIT |
+| คลิปเสียงพูดไทย สร้างด้วย Gemini TTS (Google LLC) | เสียงพูดเตือนวันพระ วันหยุด และสติ๊กเกอร์ 159 คลิป | Gemini API Additional Terms of Service |
 
 ข้อมูลวันหยุดธนาคารปี พ.ศ. 2570 อ้างอิงประกาศธนาคารแห่งประเทศไทย ฉบับที่ 37/2569 (ข้อเท็จจริงทางราชการ ไม่ใช่ซอฟต์แวร์)
 ตารางวันจีนคำนวณล่วงหน้าด้วยโปรแกรม PyEphem (MIT, Brandon Rhodes) และตรวจเทียบกับตารางของหอดูดาวฮ่องกง; ไม่มีโค้ดหรือข้อมูลของทั้งสองรวมอยู่ในแอป
@@ -385,6 +386,24 @@ support library is itself covered by the above license.
 
 SQLite (https://sqlite.org/copyright.html) อยู่ในสาธารณสมบัติ ผู้เขียนสละลิขสิทธิ์ทั้งหมด ไม่ต้องมีใบอนุญาต
 SQLite is in the Public Domain. The author disclaims copyright to this source code. In place of a legal notice, here is a blessing: May you do good and not evil. May you find forgiveness for yourself and forgive others. May you share freely, never taking more than you give.
+
+---
+
+## คลิปเสียงพูดไทย — Gemini TTS (Google LLC)
+
+ไฟล์ `app/src/main/res/raw/voice_*.wav` (ทั้งหมด 159 ไฟล์) เป็นเสียงพูดภาษาไทยที่สร้างล่วงหน้าตอนพัฒนา
+ด้วยบริการ Gemini TTS โมเดล `gemini-3.8-flash-tts` (raw PCM 24000 Hz โมโน 16-bit แปลงเป็น WAV header มาตรฐาน)
+แล้วฝังในแอปเป็นไฟล์คงที่ — แอปไม่เรียก Gemini API โดยตรงและไม่มีคีย์ใด ๆ ระหว่างใช้งาน
+
+These Thai WAV clips (159 total in the manifest) are pre-generated offline at development time with Gemini TTS
+(`gemini-3.8-flash-tts`, raw PCM 24 kHz mono 16-bit wrapped as standard WAV) and embedded in the app.
+No network call and no API key is used at runtime.
+
+- ที่มา / Source: Gemini API Speech Generation — https://ai.google.dev/gemini-api/docs/speech-generation
+- เงื่อนไข / Terms: Gemini API Additional Terms of Service (https://ai.google.dev/gemini-api/terms) — Google ไม่อ้างความเป็นเจ้าของในผลลัพธ์เสียงที่สร้าง (Output)
+- ข้อจำกัดด้านอายุ / Age Restriction (18+): แอปต้องไม่มุ่งเป้าหรือมีแนวโน้มเข้าถึงโดยผู้มีอายุต่ำกว่า 18 ปี ทั้งนี้ ThaiCalendar เป็นปฏิทินตั้งโต๊ะสำหรับผู้ใหญ่/ผู้สูงอายุในครอบครัว และไม่เรียก Gemini API โดยตรง (ฝังไฟล์ WAV คงที่ที่สร้างล่วงหน้าเท่านั้น)
+- ข้อจำกัด / Restrictions: ห้ามนำคลิปเสียงเหล่านี้ไปฝึกหรือปรับปรุงโมเดล ML/เสียง ห้ามนำไปสร้างบริการที่แข่งขันกับ Google ห้ามทำ reverse engineer และห้ามใช้โลโก้ Google หรือกล่าวอ้างว่า Google เป็นผู้รับรองแอปนี้
+- แอปไม่ได้ใช้ Google Play Services, ไม่มีคีย์บริการ และไม่ใช้ TTS ในเครื่อง — คลิปทั้งหมดเล่นจากไฟล์ในเครื่องเท่านั้น
 
 ---
 
