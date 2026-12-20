@@ -13,7 +13,7 @@
 
 **อุปกรณ์ที่รองรับ:** Android 9 (API 28) ขึ้นไป ไม่ต้องมี Google Play Services (ใช้ได้กับ Huawei และ Kindle Fire)
 
-**ข้อควรทราบ:** ไฟล์ release APK ยังไม่ได้เซ็น (unsigned) · รายละเอียดใบอนุญาตดู [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+**ข้อควรทราบ:** APK เซ็นด้วยกุญแจ debug ชุดเดียวกับ v1.0.0/v1.0.1 เพื่อให้ติดตั้งทับได้โดยข้อมูลและลายมือไม่หาย · รายละเอียดใบอนุญาตดู [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
 ## v1.0.1 — 7 ธันวาคม 2569/2026
 
