@@ -17,3 +17,6 @@ repo นี้เก็บเฉพาะไฟล์ติดตั้งแล
 3. เปิดไฟล์เพื่อติดตั้ง (ติดตั้งทับเวอร์ชันเดิมได้ ข้อมูลไม่หาย)
 
 ต้องใช้ Android 9 (API 28) ขึ้นไป ไม่ต้องมี Google Play Services
+
+## การนำไปพัฒนาต่อและการให้เครดิต
+หากนำซอร์สโค้ดหรือแอปไปเผยแพร่หรือพัฒนาต่อ กรุณาคงไฟล์ `LICENSE` และ `NOTICE` ตามเงื่อนไข Apache License 2.0 และใส่เครดิตพร้อมลิงก์กลับมายัง [somboonsrs/thai-calendar](https://github.com/somboonsrs/thai-calendar) โดย suksmile
